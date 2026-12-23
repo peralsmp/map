@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1f3a"/>
+      <stop offset="48%" stop-color="#0f3e73"/>
+      <stop offset="100%" stop-color="#0a84ff"/>
+    </linearGradient>
+    <linearGradient id="mapWater" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5cc8ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0a84ff" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.62"/>
+      <stop offset="42%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="pin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#64d2ff"/>
+      <stop offset="50%" stop-color="#0a84ff"/>
+      <stop offset="100%" stop-color="#0052cc"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Subtle stylized cartography -->
+  <path d="M0 320 C110 270, 210 385, 340 310 C410 270, 465 250, 512 270 L512 512 L0 512 Z" fill="url(#mapWater)"/>
+  <path d="M-20 175 L532 105" stroke="rgba(255,255,255,0.2)" stroke-width="18" fill="none"/>
+  <path d="M135 -20 L215 532" stroke="rgba(255,255,255,0.16)" stroke-width="16" fill="none"/>
+  <path d="M365 -20 L295 532" stroke="rgba(255,255,255,0.14)" stroke-width="14" fill="none"/>
+  <!-- Liquid glass lens disc -->
+  <circle cx="256" cy="248" r="144" fill="url(#glass)" stroke="rgba(255,255,255,0.72)" stroke-width="4"/>
+  <circle cx="256" cy="248" r="134" fill="none" stroke="rgba(10,132,255,0.28)" stroke-width="2"/>
+  <!-- Glossy curved specular highlight -->
+  <path d="M152 178 C195 126, 317 126, 360 178 C322 156, 190 156, 152 178 Z" fill="rgba(255,255,255,0.78)"/>
+  <!-- Route ribbon -->
+  <path d="M174 302 C202 252, 238 286, 256 266" stroke="#30d158" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <!-- Center droplet pin -->
+  <path d="M256 142 C209 142 172 179 172 226 C172 287 256 358 256 358 C256 358 340 287 340 226 C340 179 303 142 256 142 Z" fill="url(#pin)" stroke="rgba(255,255,255,0.9)" stroke-width="6"/>
+  <circle cx="256" cy="224" r="32" fill="#ffffff"/>
+</svg>

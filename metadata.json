@@ -1,0 +1,6 @@
+{
+  "name": "Liquid Maps",
+  "description": "Interactive Google Maps powered by a real-time, zero-blur multi-layered iOS 27 Liquid Glass optical material with Clear, Default, and Tinted presets.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
